@@ -1,0 +1,24 @@
+{
+  "name": "adnan-jaffari-birthday-experience",
+  "version": "1.0.0",
+  "description": "A luxury, cinematic, emotional birthday experience and digital love story for Adnan Jaffari.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "keywords": [
+    "birthday",
+    "love-story",
+    "adnan-jaffari",
+    "luxury-design",
+    "cinematic",
+    "full-stack"
+  ],
+  "author": "With Love",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.2"
+  }
+}

@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adnan Jaffari | A Premium Romantic Birthday Experience & Love Story</title>
+  <meta name="description" content="A cinematic, premium dark-red romantic digital love story and birthday celebration for Adnan Jaffari. The Monochrome Nomad, Architect of Calm.">
+  <meta name="theme-color" content="#0a0304">
+
+  <!-- Favicon & Styling -->
+  <link rel="stylesheet" href="client/css/style.css">
+</head>
+<body class="pre-reveal">
+
+  <!-- Cinematic Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-heart"></div>
+    <div class="preloader-text">A Love Story Unfolding</div>
+  </div>
+
+  <!-- Starscape & Fireworks Canvases (ambient floating hearts are DOM-based, spawned by app.js) -->
+  <canvas id="starscape-canvas"></canvas>
+
+  <!-- Custom Cursor Follower -->
+  <div class="custom-cursor" id="custom-cursor"></div>
+  <div class="custom-cursor-follower" id="custom-cursor-follower"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+  <!-- Sticky Luxury Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">ADNAN <span>JAFFARI</span></a>
+    <button class="mobile-nav-toggle" id="mobile-nav-toggle">☰</button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About Him</a></li>
+      <li><a href="#travel">Travel</a></li>
+      <li><a href="#birthday">Birthday</a></li>
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#time-together">Together</a></li>
+      <li><a href="#life-timer">Life Timer</a></li>
+      <li><a href="#countdown">Countdown</a></li>
+      <li><a href="#memory-wall">Memories</a></li>
+      <li><a href="#reasons">Reasons</a></li>
+      <li><a href="#letters">Letters</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#favorites">Favorites</a></li>
+      <li><a href="#wishes">Wish</a></li>
+      <li><a href="#final">Finale</a></li>
+    </ul>
+  </nav>
+
+  <!-- Floating Audio Player Widget -->
+  <div class="music-player-widget">
+    <button class="music-btn" id="music-play-btn" aria-label="Toggle Music">▶</button>
+    <div class="music-info">
+      <span class="music-title">ROMANTIC INSTRUMENTAL</span>
+      <span class="music-sub" id="music-status">Click to Play Melody</span>
+    </div>
+  </div>
+
+  <!-- 1. HERO SECTION -->
+  <section class="hero-section" id="hero">
+    <div class="hero-badge">A PREMIUM DIGITAL LOVE STORY & CELEBRATION</div>
+    <h1 class="hero-main-title">ADNAN JAFFARI</h1>
+    <p class="hero-quote">"The Monochrome Nomad • The Architect of Calm • Born 11th August 1997"</p>
+    <a href="#about" class="hero-cta-btn">Begin The Journey ✨</a>
+    <div class="hero-scroll-hint"><span></span>SCROLL</div>
+  </section>
+
+  <!-- 2. ABOUT HIM SECTION -->
+  <section id="about">
+    <div class="section-header">
+      <span class="section-tag">ISSUE ♡ ♡ BEAUTY IN THE SHADOWS</span>
+      <h2 class="section-title">The Architect of Calm</h2>
+      <p class="section-subtitle">"Silence is not the absence of sound, but the presence of focus."</p>
+    </div>
+    <div class="grid-2">
+      <div class="about-portrait-box">
+        <img src="assets/images/hero.jpg" alt="Adnan Jaffari Portrait" class="lightbox-trigger">
+      </div>
+      <div class="glass-card about-content-box">
+        <span class="magazine-badge">THE MONOCHROME NOMAD</span>
+        <h3>Stillness In Motion</h3>
+        <p>There is a specific kind of strength in silence. For Adnan Jaffari, life is not about the noise of the crowd, but the resonance of a single note. He is a man who moves through the world with a quiet intensity, finding peace in the morning mist of a new city and the deep, aromatic steam of a perfect cup of black coffee.</p>
+        <p>Whether analyzing the complex layers of a traditional Biryani or listening to the deep low frequency of a bass guitar, he does so with a serious mind and a peaceful heart. He doesn't just visit places; he observes them.</p>
+        <div style="margin-top:20px; display:flex; gap:15px;">
+          <div class="counter-box" style="flex:1;">
+            <span class="counter-number">100%</span>
+            <span class="counter-label">Composure</span>
+          </div>
+          <div class="counter-box" style="flex:1;">
+            <span class="counter-number">∞</span>
+            <span class="counter-label">Depth & Integrity</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TRAVEL MEMORIES -->
+  <section id="travel">
+    <div class="section-header">
+      <span class="section-tag">ESSENTIALS FOR THE JOURNEY</span>
+      <h2 class="section-title">The Paced Traveler</h2>
+      <p class="section-subtitle">"The sky is never just black; it is a thousand shades of blue."</p>
+    </div>
+    <div class="grid-2">
+      <div class="glass-card">
+        <img src="assets/images/travel.jpg" alt="Travel Pose" style="width:100%; border-radius:12px; margin-bottom:15px;" class="lightbox-trigger">
+        <h4 style="font-family:var(--font-serif); color:var(--gold-light); font-size:1.4rem; margin-bottom:8px;">Quiet Exploration</h4>
+        <p style="color:var(--text-muted);">"Traveling is often seen as a rush to see monuments, but for Adnan, it is a slow immersion into foreign rhythms. He walks the streets not as a tourist, but as a student of the world."</p>
+      </div>
+      <div class="glass-card" style="display:flex; flex-direction:column; justify-content:center;">
+        <blockquote style="font-family:var(--font-display); font-size:1.5rem; color:var(--gold-light); font-style:italic; border-left:3px solid var(--gold-primary); padding-left:20px; margin-bottom:20px;">
+          "In the shade of gray, the truth finds its most honest form. Quality is remembered long after the price is forgotten."
+        </blockquote>
+        <p style="color:var(--text-muted);">Every country has a different tempo. Some are fast and percussive; others are slow and melodic. He adjusts his internal metronome to match the land he is walking on, finding harmony wherever he goes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BIRTHDAY CELEBRATION -->
+  <section id="birthday">
+    <div class="section-header">
+      <span class="section-tag">11TH AUGUST CELEBRATION</span>
+      <h2 class="section-title">Happy Birthday Adnan</h2>
+      <p class="section-subtitle">Make a wish into the stars...</p>
+    </div>
+    <div class="cake-container">
+      <img src="assets/images/cake.jpg" alt="Luxury Birthday Cake" class="cake-img">
+      <button class="blow-candle-btn" id="blow-candles-btn">✨ Blow Out The Candles ✨</button>
+    </div>
+    <div class="glass-card" id="wish-reveal-box" style="display:none; max-width:800px; text-align:center;">
+      <h3 style="font-family:var(--font-serif); color:var(--gold-primary); font-size:2rem; margin-bottom:15px;">A Birthday Wish Just For You ❤️</h3>
+      <p style="font-family:var(--font-display); font-size:1.3rem; color:#eee; line-height:1.8;">
+        May your path always be illuminated by peace, wisdom, and joy. May every journey you take bring you closer to your dreams, and may you forever know how deeply cherished and admired you are.
+      </p>
+    </div>
+  </section>
+
+  <!-- 5. OUR STORY - PAKISTAN TO SPAIN -->
+  <section id="story">
+    <div class="section-header">
+      <span class="section-tag">OUR JOURNEY ACROSS BORDERS</span>
+      <h2 class="section-title">Pakistan 🇵🇰 to Spain 🇪🇸</h2>
+      <p class="section-subtitle">How two worlds connected across 6,700 kilometers...</p>
+    </div>
+    <div class="story-map-card">
+      <div class="distance-display">
+        <div class="location-node">
+          <span class="flag-icon">🇵🇰</span>
+          <span class="location-name">Pakistan</span>
+        </div>
+        <div class="connection-line">
+          <div class="plane-icon">✈️</div>
+        </div>
+        <div class="location-node">
+          <span class="flag-icon">🇪🇸</span>
+          <span class="location-name">Spain</span>
+        </div>
+      </div>
+      <p style="color:var(--text-muted); max-width:700px; margin:0 auto; font-size:1.1rem;">
+        On <strong style="color:var(--gold-light);">15 February 2025</strong>, you became my very first male friend. On <strong style="color:var(--gold-light);">17 February 2025</strong>, you officially came into my life as my first crush. Distance is just a number when two hearts share the exact same rhythm.
+      </p>
+    </div>
+  </section>
+
+  <!-- 6. TIME TOGETHER LIVE COUNTER -->
+  <section id="time-together">
+    <div class="section-header">
+      <span class="section-tag">LIVE COUNTER SINCE 15 FEB 2025</span>
+      <h2 class="section-title">Time We Have Been Connected</h2>
+      <p class="section-subtitle">Updating live every single millisecond...</p>
+    </div>
+    <div class="grid-3" style="max-width:1000px;">
+      <div class="counter-box">
+        <span class="counter-number" id="together-months">0</span>
+        <span class="counter-label">Months Connected</span>
+      </div>
+      <div class="counter-box">
+        <span class="counter-number" id="together-days">0</span>
+        <span class="counter-label">Days Together</span>
+      </div>
+      <div class="counter-box">
+        <span class="counter-number"><span id="together-hours">00</span>:<span id="together-minutes">00</span>:<span id="together-seconds">00</span></span>
+        <span class="counter-label">Hours : Mins : Secs</span>
+      </div>
+    </div>
+    <div style="margin-top:20px; color:var(--gold-light); font-family:var(--font-serif);">
+      Milliseconds: <span id="together-ms" style="color:var(--crimson-accent); font-weight:700;">000</span>
+    </div>
+  </section>
+
+  <!-- 7. HIS LIFE TIMER -->
+  <section id="life-timer">
+    <div class="section-header">
+      <span class="section-tag">BORN 11TH AUGUST 1997</span>
+      <h2 class="section-title">Adnan's Life Timer</h2>
+      <p class="section-subtitle">Celebrating every precious moment of your existence...</p>
+    </div>
+    <div class="grid-4" style="max-width:1100px;">
+      <div class="counter-box">
+        <span class="counter-number" id="life-years">0</span>
+        <span class="counter-label">Years of Greatness</span>
+      </div>
+      <div class="counter-box">
+        <span class="counter-number" id="life-days">0</span>
+        <span class="counter-label">Total Days Alive</span>
+      </div>
+      <div class="counter-box">
+        <span class="counter-number" id="life-hours">0</span>
+        <span class="counter-label">Total Hours</span>
+      </div>
+      <div class="counter-box">
+        <span class="counter-number" id="life-minutes">0</span>
+        <span class="counter-label">Total Minutes</span>
+      </div>
+    </div>
+    <div style="margin-top:25px; text-align:center; font-family:var(--font-serif); color:var(--gold-light);">
+      Live Precision: <span id="life-seconds" style="color:var(--rose-bright);">0</span> seconds | <span id="life-ms" style="color:var(--crimson-accent);">000</span> ms
+    </div>
+  </section>
+
+  <!-- COUNTDOWN TO NEXT BIRTHDAY -->
+  <section id="countdown">
+    <div class="section-header">
+      <span class="section-tag">COUNTING DOWN TO 11TH AUGUST</span>
+      <h2 class="section-title">Until We Celebrate Again</h2>
+      <p class="section-subtitle">Every second brings us closer to your next chapter...</p>
+    </div>
+    <div class="countdown-grid">
+      <div class="countdown-box">
+        <span class="countdown-number" id="countdown-days">0</span>
+        <span class="countdown-label">Days</span>
+      </div>
+      <div class="countdown-box">
+        <span class="countdown-number" id="countdown-hours">00</span>
+        <span class="countdown-label">Hours</span>
+      </div>
+      <div class="countdown-box">
+        <span class="countdown-number" id="countdown-minutes">00</span>
+        <span class="countdown-label">Minutes</span>
+      </div>
+      <div class="countdown-box">
+        <span class="countdown-number" id="countdown-seconds">00</span>
+        <span class="countdown-label">Seconds</span>
+      </div>
+    </div>
+    <div class="section-divider"></div>
+  </section>
+
+  <!-- 8. MEMORY WALL -->
+  <section id="memory-wall">
+    <div class="section-header">
+      <span class="section-tag">PERSONAL SNAPSHOTS</span>
+      <h2 class="section-title">Wall of Memories</h2>
+      <p class="section-subtitle">"Nothing is lost, Only change..."</p>
+    </div>
+    <div class="memory-wall-grid">
+      <div class="polaroid-card">
+        <div class="polaroid-img-wrapper">
+          <img src="assets/images/1.jpeg" alt="Memory 1" class="lightbox-trigger">
+        </div>
+        <div class="polaroid-caption">"Beauty in the Shadows"</div>
+      </div>
+      <div class="polaroid-card">
+        <div class="polaroid-img-wrapper">
+          <img src="assets/images/2.jpeg" alt="Memory 2" class="lightbox-trigger">
+        </div>
+        <div class="polaroid-caption">"From the ashes we will rise."</div>
+      </div>
+      <div class="polaroid-card">
+        <div class="polaroid-img-wrapper">
+          <img src="assets/images/3.jpeg" alt="Memory 3" class="lightbox-trigger">
+        </div>
+        <div class="polaroid-caption">"Fire in the heart & flame in mind."</div>
+      </div>
+      <div class="polaroid-card">
+        <div class="polaroid-img-wrapper">
+          <img src="assets/images/4.jpeg" alt="Memory 4" class="lightbox-trigger">
+        </div>
+        <div class="polaroid-caption">"You are all I have AS ❤️"</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. REASONS WHY HE IS SPECIAL -->
+  <section id="reasons">
+    <div class="section-header">
+      <span class="section-tag">10 UNIQUE QUALITIES</span>
+      <h2 class="section-title">Why Adnan Is Special</h2>
+      <p class="section-subtitle">Ten reasons why you mean the world to me...</p>
+    </div>
+    <div class="grid-3">
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">1. Quiet Strength</h4><p>You carry peace wherever you go, grounding everyone around you.</p></div>
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">2. Master of Focus</h4><p>You see details in music, coffee, and life that others miss.</p></div>
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">3. Genuine Kindness</h4><p>Your gentle heart shines through your words and actions.</p></div>
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">4. Timeless Style</h4><p>Classic coordinates, monochrome elegance, effortlessly sharp.</p></div>
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">5. Listening Power</h4><p>In a world that talks too much, you listen with genuine intent.</p></div>
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">6. Unwavering Integrity</h4><p>You stand firm in your values with calm stoic composure.</p></div>
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">7. Passion for Music</h4><p>You feel the low frequencies and depth of acoustic harmony.</p></div>
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">8. Warm Smile</h4><p>Your smile brightens even the dark midnight hours.</p></div>
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">9. First Male Friend</h4><p>The most trustworthy companion I have ever known.</p></div>
+      <div class="glass-card"><h4 style="color:var(--gold-primary);">10. My First Crush</h4><p>The one who holds a special permanent spot in my heart.</p></div>
+    </div>
+  </section>
+
+  <!-- 10. LOVE LETTERS -->
+  <section id="letters">
+    <div class="section-header">
+      <span class="section-tag">HANDWRITTEN FROM THE HEART</span>
+      <h2 class="section-title">Letters For You</h2>
+      <p class="section-subtitle">Click on any envelope to open...</p>
+    </div>
+    <div class="letters-grid">
+      <div class="envelope-card" data-letter-id="1">
+        <span class="envelope-stamp">✉️</span>
+        <div class="envelope-title">Letter I: To The Nomad</div>
+        <p style="font-size:0.85rem; color:var(--text-muted);">Click to unfold note</p>
+      </div>
+      <div class="envelope-card" data-letter-id="2">
+        <span class="envelope-stamp">💌</span>
+        <div class="envelope-title">Letter II: Across Borders</div>
+        <p style="font-size:0.85rem; color:var(--text-muted);">Pakistan to Spain</p>
+      </div>
+      <div class="envelope-card" data-letter-id="3">
+        <span class="envelope-stamp">🌹</span>
+        <div class="envelope-title">Letter III: The Beginning</div>
+        <p style="font-size:0.85rem; color:var(--text-muted);">15 & 17 February 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. GALLERY -->
+  <section id="gallery">
+    <div class="section-header">
+      <span class="section-tag">THE MONOCHROME PORTFOLIO</span>
+      <h2 class="section-title">Photo Gallery</h2>
+      <p class="section-subtitle">Click any portrait for full cinematic lightbox view</p>
+    </div>
+    <div class="grid-3">
+      <img src="assets/images/5.jpeg" alt="Gallery 1" style="width:100%; border-radius:12px; cursor:pointer;" class="lightbox-trigger">
+      <img src="assets/images/6.jpeg" alt="Gallery 2" style="width:100%; border-radius:12px; cursor:pointer;" class="lightbox-trigger">
+      <img src="assets/images/7.jpeg" alt="Gallery 3" style="width:100%; border-radius:12px; cursor:pointer;" class="lightbox-trigger">
+    </div>
+  </section>
+
+  <!-- 12. FAVORITE THINGS -->
+  <section id="favorites">
+    <div class="section-header">
+      <span class="section-tag">ADNAN'S CURATED WORLD</span>
+      <h2 class="section-title">Favorite Things</h2>
+      <p class="section-subtitle">The refined elements that define your taste</p>
+    </div>
+    <div class="grid-3">
+      <div class="glass-card" style="text-align:center;"><span style="font-size:2.5rem;">☕</span><h4 style="color:var(--gold-light); margin:10px 0;">Black Coffee</h4><p style="font-size:0.9rem; color:var(--text-muted);">A serious study in dark roast & stillness.</p></div>
+      <div class="glass-card" style="text-align:center;"><span style="font-size:2.5rem;">🎸</span><h4 style="color:var(--gold-light); margin:10px 0;">Acoustic Bass</h4><p style="font-size:0.9rem; color:var(--text-muted);">Low frequency resonance that grounds the soul.</p></div>
+      <div class="glass-card" style="text-align:center;"><span style="font-size:2.5rem;">🍛</span><h4 style="color:var(--gold-light); margin:10px 0;">Spiced Biryani</h4><p style="font-size:0.9rem; color:var(--text-muted);">A rich, spiced symphony of history and flavor.</p></div>
+    </div>
+  </section>
+
+  <!-- 13. BIRTHDAY WISHES FROM THE HEART -->
+  <section id="wishes">
+    <div class="section-header">
+      <span class="section-tag">A DEDICATION TO YOU</span>
+      <h2 class="section-title">Wishes From The Heart</h2>
+      <p class="section-subtitle">Leave your own birthday wish for Adnan</p>
+    </div>
+    <div class="wishes-wall-grid" id="wishes-wall-grid"></div>
+    <div class="glass-card" style="width:100%; max-width:700px;">
+      <form id="wish-submission-form">
+        <div style="margin-bottom:15px;">
+          <input type="text" id="wish-sender" placeholder="Your Name" style="width:100%; padding:12px; background:rgba(0,0,0,0.5); border:1px solid var(--glass-border); color:#fff; border-radius:8px;" required>
+        </div>
+        <div style="margin-bottom:15px;">
+          <textarea id="wish-message" rows="4" placeholder="Write your emotional birthday message..." style="width:100%; padding:12px; background:rgba(0,0,0,0.5); border:1px solid var(--glass-border); color:#fff; border-radius:8px;" required></textarea>
+        </div>
+        <button type="submit" style="width:100%; padding:14px; background:var(--gold-gradient); border:none; border-radius:30px; font-weight:bold; cursor:pointer;">Send Wish To The Stars ✨</button>
+      </form>
+      <div id="wish-form-response" style="margin-top:15px; text-align:center;"></div>
+    </div>
+  </section>
+
+  <!-- LOVE NOTES TICKER -->
+  <section id="love-notes" style="min-height:auto; padding:60px 5vw;">
+    <div class="notes-ticker-wrap">
+      <div class="notes-ticker-track">
+        <span>Quiet Strength</span>
+        <span>Architect of Calm</span>
+        <span>Black Coffee Connoisseur</span>
+        <span>Acoustic Bass Lover</span>
+        <span>The Monochrome Nomad</span>
+        <span>Serious Traveler</span>
+        <span>Biryani Enthusiast</span>
+        <span>Forever Special</span>
+        <!-- duplicated for seamless loop -->
+        <span>Quiet Strength</span>
+        <span>Architect of Calm</span>
+        <span>Black Coffee Connoisseur</span>
+        <span>Acoustic Bass Lover</span>
+        <span>The Monochrome Nomad</span>
+        <span>Serious Traveler</span>
+        <span>Biryani Enthusiast</span>
+        <span>Forever Special</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 14. FINAL SURPRISE & FINALE -->
+  <section id="final" style="text-align:center; min-height:100vh; justify-content:center;">
+    <span class="section-tag" style="color:var(--crimson-accent);">THE FINAL SURPRISE</span>
+    <h2 class="hero-main-title" style="font-size:clamp(3rem, 8vw, 6rem);">Happy Birthday ❤️</h2>
+    <p style="font-family:var(--font-display); font-size:1.8rem; color:var(--gold-light); max-width:800px; margin:0 auto 30px; font-style:italic;">
+      "Thank you for being part of my life. Distance can never diminish what is written in the stars."
+    </p>
+    <div style="font-family:var(--font-serif); letter-spacing:4px; color:var(--text-muted);">
+      ADNAN JAFFARI • FOREVER SPECIAL
+    </div>
+  </section>
+
+  <!-- Letter Modal -->
+  <div class="letter-modal" id="letter-modal">
+    <div class="letter-paper">
+      <button class="close-modal-btn" id="close-modal-btn">✕</button>
+      <h3 id="modal-letter-title">Letter Title</h3>
+      <p id="modal-letter-body">Letter body content...</p>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <img src="" id="lightbox-img" alt="Lightbox Preview">
+  </div>
+
+  <!-- Scripts -->
+  <script src="client/js/timers.js"></script>
+  <script src="client/js/app.js"></script>
+
+</body>
+</html>
