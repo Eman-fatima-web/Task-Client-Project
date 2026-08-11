@@ -298,63 +298,45 @@ function initScrollReveal() {
 
 /* 4. Ambient Web Audio Romantic Piano Synthesizer */
 function initAudioPlayer() {
-  const playBtn = document.getElementById('music-play-btn');
-  const infoText = document.getElementById('music-status');
-  if (!playBtn) return;
 
-  let audioCtx = null;
-  let isPlaying = false;
-  let intervalId = null;
+    const playBtn = document.getElementById("music-play-btn");
+    const infoText = document.getElementById("music-status");
+    const music = document.getElementById("bg-music");
 
-  const notes = [185.00, 220.00, 277.18, 329.63, 369.99, 440.00, 554.37, 659.25];
+    if (!playBtn || !music) return;
 
-  function playTone(freq, duration = 2.5) {
-    if (!audioCtx) return;
-    const osc = audioCtx.createOscillator();
-    const gain = audioCtx.createGain();
+    let isPlaying = false;
 
-    osc.type = 'sine';
-    osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+    playBtn.addEventListener("click", () => {
 
-    gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
-    gain.gain.exponentialRampToValueAtTime(0.15, audioCtx.currentTime + 0.3);
-    gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+        if (!isPlaying) {
 
-    osc.connect(gain);
-    gain.connect(audioCtx.destination);
+            music.play();
 
-    osc.start();
-    osc.stop(audioCtx.currentTime + duration);
-  }
+            playBtn.innerHTML = "❚❚";
 
-  function startMelody() {
-    intervalId = setInterval(() => {
-      const note = notes[Math.floor(Math.random() * notes.length)];
-      playTone(note, 3);
-    }, 1200);
-  }
+            if(infoText){
+                infoText.textContent = "Playing...";
+            }
 
-  playBtn.addEventListener('click', () => {
-    if (!audioCtx) {
-      audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    }
+            isPlaying = true;
 
-    if (audioCtx.state === 'suspended') {
-      audioCtx.resume();
-    }
+        } else {
 
-    if (!isPlaying) {
-      isPlaying = true;
-      playBtn.innerHTML = '❚❚';
-      if (infoText) infoText.textContent = 'Playing: Endless Symphony ❤️';
-      startMelody();
-    } else {
-      isPlaying = false;
-      playBtn.innerHTML = '▶';
-      if (infoText) infoText.textContent = 'Click to Play Melody';
-      clearInterval(intervalId);
-    }
-  });
+            music.pause();
+            music.currentTime = 0;
+
+            playBtn.innerHTML = "▶";
+
+            if(infoText){
+                infoText.textContent = "Click to Play Melody";
+            }
+
+            isPlaying = false;
+        }
+
+    });
+
 }
 
 /* 5. Love Letter Envelope Modal Handler */
